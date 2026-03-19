@@ -39,11 +39,11 @@ public class Factura {
     }
 
     public void mostrarResumen() {
-        System.out.println("Factura #" + id);
+        System.out.println(" \n Factura #" + id);
         for (int i = 0; i < totalProductos; i++) {
             System.out.println(productos[i]);
         }
-        System.out.println("TOTAL A PAGAR: " + calcularTotal());
+        System.out.println(" \n TOTAL A PAGAR: " + calcularTotal());
     }
 
     public int getId() { return id; }

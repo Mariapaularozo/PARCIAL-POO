@@ -13,6 +13,16 @@ public class ProductoElectronico extends Producto {
     }
 
     @Override
+    public String Tostring () {
+
+    }
+
+
+
+
+
+
+    @Override
     public String toString() {
         return "Electronico | " + super.toString()
                 + " | Impuesto: 19%";

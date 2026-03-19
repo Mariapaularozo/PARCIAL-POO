@@ -1,5 +1,4 @@
 import modelo.Factura;
-import modelo.Producto;
 import modelo.ProductoGeneral;
 import modelo.ProductoElectronico;
 import modelo.ProductoPerecedero;
